@@ -13,7 +13,7 @@
       51607471930
     ]
   },
-  "coreSha256": "9fd00bc04d201ac2e43cc332e42485892c188f7069203add1941376aaaa65dbb",
+  "coreSha256": "e895e00d22f049480aadb7315853fed3a525083c4f07f5606fab4e22a2bc4ba9",
   "acceptance": [
     "Type registry and scenario/context controls; real loaded fonts, fallback via ?fail=1, digest/license contract; preview and compare; Studio type+domain+device handoff survives host transition"
   ],
@@ -71,7 +71,7 @@
     },
     "exactOriginalBlobRecords": 97,
     "exactRuntimeBlobMatches": 297,
-    "coreSha256": "9fd00bc04d201ac2e43cc332e42485892c188f7069203add1941376aaaa65dbb",
+    "coreSha256": "e895e00d22f049480aadb7315853fed3a525083c4f07f5606fab4e22a2bc4ba9",
     "recoverySha256": "a0e682bbcd3b3b6d6237e17b57d33a9fe1b5205f2049bc16a2f002043fc4eca2",
     "notes": "Original ownership records independently checked against exact final main Git tree; restored standalone adaptations and scoped artifacts retained. No build/browser/deployment claim.",
     "node": "22.24.0",
