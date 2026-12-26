@@ -206,3 +206,14 @@
 .studioSwapControls button[id="s-set"][role="combobox"] > span:first-child { min-width:0; white-space:normal; overflow-wrap:anywhere; text-overflow:clip; overflow:visible; }
 
 .domainRequest{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:24rem;font-size:.8rem}
+
+/* 서체 토큰 내보내기 */
+.typeExport { margin: var(--space-5) 0 var(--space-6); padding: var(--space-4); border: 1px solid var(--color-line); border-radius: var(--radius); min-width: 0; }
+.typeExport .typeSectionTitle { margin-top: 0; }
+.typeExportControls { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-3) var(--space-5); margin: 0 0 var(--space-3); }
+.typeExportCheck { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--tap-min); font-size: var(--text-sm); }
+.typeExportTabs, .typeExportActions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.typeExportTabs button, .typeExportActions button { font: inherit; font-size: var(--text-sm); background: var(--color-bg); cursor: pointer; }
+.typeExportTabs button[aria-pressed="true"] { background: var(--color-fg); border-color: var(--color-fg); color: var(--color-bg); }
+.typeExportCode { max-height: 22rem; margin: var(--space-3) 0; padding: var(--space-3); overflow: auto; border-radius: var(--radius); background: var(--color-surface); font-family: var(--font-mono); font-size: var(--text-xs); line-height: 1.5; white-space: pre; }
+.typeExportCode:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }

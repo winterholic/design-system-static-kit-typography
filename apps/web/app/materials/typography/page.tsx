@@ -8,7 +8,9 @@ import {purposeOf} from '@/features/platform/labels';
 import {typeView} from '@/features/materials/materials.server';
 import {studioForTypeSystem} from '@/features/materials/studio-link';
 import {Thumb} from '@/features/explore/Thumb';
-import {materials, probeDesign, typographyControls, typographySpecimen} from '@/features/platform/platform.server';
+import {materials, probeDesign, typePresets, typographyControls, typographySpecimen} from '@/features/platform/platform.server';
+import {TypeExport, type TypeExportChoice} from '@/features/platform/TypeExport';
+import {presetSource, specimenSource} from '@/lib/type-export.mjs';
 import {renderSrc} from '@/features/platform/render-url';
 import {TypeCompare, TYPE_COMPARE_SCENARIOS, type TypeQuery} from '@/features/platform/TypeCompare';
 import {typeDomainContext, typeDomainScenario} from '@/features/platform/type-scenarios.mjs';
@@ -98,6 +100,11 @@ export default async function TypographyPage({searchParams}: {searchParams: Prom
     if (probe.ok) { detail = {scenario: scenarioItem, request}; break; }
     detailReason ||= probe.reason;
   }
+  // 내보내기 입력은 Core 결과를 그대로 넘긴다. 웹폰트가 있는 시스템은 켠 결과도 함께 준비해 화면 설정과 무관하게 선택할 수 있다.
+  const exportChoices: TypeExportChoice[] = selectedId && selected ? [
+    {key: 'system', label: `${selected.label} (서체 시스템)`, off: specimenSource(webfontsOn ? typographySpecimen(selectedId) ?? selected : selected), on: selected.webfont.available ? specimenSource(webfontsOn ? selected : typographySpecimen(selectedId, {webfonts: true}) ?? selected) : null},
+    ...typePresets().map(preset => ({key: `preset:${preset.id}`, label: `${preset.label} (기본 프리셋)`, off: presetSource(preset), on: null})),
+  ] : [];
   const controls = selectedId ? typographyControls(selectedId, selectedContexts) : [];
   const numeralsFeature = NUMS_FEATURE[selected?.numerals as keyof typeof NUMS_FEATURE] ?? NUMS_FEATURE.proportional;
 
@@ -192,6 +199,8 @@ export default async function TypographyPage({searchParams}: {searchParams: Prom
       {detail
         ? <p><Link className={styles.chipLink} href={studioForTypeSystem(selectedId, detail.scenario.purpose, {domainContext: detail.request.domainContext as string | undefined, ...(modeExplicit ? {mode} : {})})}>이 시스템으로 Studio 열기</Link></p>
         : <p role="status" className="note" data-testid="type-studio-unavailable">Studio로 열 수 없습니다. Core 이유: {detailReason || 'Core 결과 없음'}</p>}
+
+      <TypeExport choices={exportChoices} />
 
       <h3 className={styles.typeSectionTitle}>27개 역할</h3>
       <ul className={styles.typeRoleList} data-testid="type-role-list">

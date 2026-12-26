@@ -187,3 +187,9 @@ export function probeDesign(request: AssembleRequest, {retainOutput = false} = {
   if (r.ok || !r.errors.some(error => error.code === 'INTERNAL' || error.code === 'SERVICE_MISSING')) probeCache.set(key, out);
   return out;
 }
+
+/** Core 의 기본 서체 프리셋(역할 7개). 서체 시스템과 달리 번들 웹폰트가 없다. */
+export function typePresets(): any[] {
+  const r = catalogRead<{presets: any[]}>('getTypePresets', {});
+  return r.ok ? r.value.presets : [];
+}
