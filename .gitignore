@@ -6,3 +6,8 @@ vendor/core.tgz
 docs/evidence/
 playwright-report/
 test-results/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+.vercel
