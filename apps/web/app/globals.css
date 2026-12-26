@@ -140,3 +140,6 @@ html { scroll-padding-block-start:calc(var(--header-height) + var(--space-2)); }
 /* Independent sibling routes are deliberately noninteractive until an owner origin exists. */
 [data-handoff-unavailable]{opacity:.68;cursor:default;text-decoration:none}
 [data-handoff-unavailable] small{font-size:.75em;white-space:normal}
+
+/* 형제 작업 공간 주소가 설정되지 않은 링크는 눌리는 것처럼 보이지 않게 흐리게 둔다. */
+[data-handoff-unavailable] { color: var(--color-muted); cursor: default; }
