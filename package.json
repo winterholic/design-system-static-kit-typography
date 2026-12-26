@@ -1,0 +1,20 @@
+{
+  "name": "@winterholic/static-kit-typography-repo",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": "22.x"
+  },
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "build": "npm --workspace apps/web run build",
+    "dev": "npm --workspace apps/web run dev",
+    "start": "npm --workspace apps/web run start",
+    "verify:inputs": "node scripts/verify-build-inputs.mjs",
+    "prebuild": "npm run verify:inputs",
+    "predev": "npm run verify:inputs",
+    "test:owner": "npm --workspace apps/web run test:unit"
+  }
+}

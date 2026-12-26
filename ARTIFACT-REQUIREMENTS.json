@@ -1,0 +1,227 @@
+{
+  "source": {
+    "repo": "winterholic/design-system-static-kit",
+    "commit": "58032727dd61ec5ef0f7a96d7652f72eb85fe1a1",
+    "tree": "41c9f0df2365553f86ab5422cd950ad889e050c5",
+    "engineVersion": "0.9.0/1.3.0",
+    "catalogVersion": "2.4.0",
+    "verifiedCandidateCommit": "e6222c69140b2d1a0631d011d43d2947d6fa9282",
+    "verifiedCandidateRuns": [
+      51607471671,
+      51607471930
+    ]
+  },
+  "app": "typography",
+  "originalGeneratedInputs": [
+    {
+      "path": "site/previews/332438d3d1605341859143d0a27d5b87.svg",
+      "sha": "15c871a1ac4c086467ff4d9639b3b382fda64f53",
+      "size": 71620
+    },
+    {
+      "path": "site/previews/36ff62f42b812724c88bca14458bf761.svg",
+      "sha": "95993e6170d8bb36f18fd2bc06bcc95297e91d86",
+      "size": 96410
+    },
+    {
+      "path": "site/previews/46f86745c51e48f398771792367f0573.svg",
+      "sha": "0a855889c51226282e0f64f2c1ebd52e8d8f39fc",
+      "size": 70463
+    },
+    {
+      "path": "site/previews/54a0e8c101669028081069f5fad69087.svg",
+      "sha": "fe5f4768afe912518baf20ce0eb124c8c271fe43",
+      "size": 72138
+    },
+    {
+      "path": "site/previews/84bc438e32bc2db61df24cd6cad40a4c.svg",
+      "sha": "34c6b9434e01446248780be7af0c9190459b1e89",
+      "size": 70929
+    },
+    {
+      "path": "site/previews/951dc626503883051a03dff4681a60cc.svg",
+      "sha": "c6bb2290ba7e994b78a740ceabe1c52fd4d1122d",
+      "size": 70626
+    },
+    {
+      "path": "site/previews/9ea842c8829704ff9238c31295876df2.svg",
+      "sha": "b3fcd85e2cb22bd395dbfe4d57b8c34ee33a5a99",
+      "size": 70722
+    },
+    {
+      "path": "site/previews/b7ee1ccef24d45fa28807b774ccf9a90.svg",
+      "sha": "c7e5c8f4acfdf256e5777b6bee51312b678016c2",
+      "size": 70949
+    },
+    {
+      "path": "site/previews/b82a29bac335eb8c7dbc447358e04bd5.svg",
+      "sha": "df27e1ecc50d2159c27e6190f7f8e2746347ae00",
+      "size": 70832
+    },
+    {
+      "path": "site/previews/d6cedcde07aa0b3a81219369205909a8.svg",
+      "sha": "d4fb918341326c2a0167a50d4f657b45304aefa3",
+      "size": 71616
+    },
+    {
+      "path": "site/previews/dab6760edb42fbb22b74e6ea87d37fea.svg",
+      "sha": "ed07d7fe23c57ce3fb0b2ec6cd08240c7d0b3949",
+      "size": 99058
+    },
+    {
+      "path": "site/previews/e4c5e648c6ccaaa08c4383cec9ad8510.svg",
+      "sha": "d09813332132003252f5cfe367d3782ce5e62c7b",
+      "size": 96413
+    },
+    {
+      "path": "site/previews/e7017bf2087074a533768e4046d41d1c.svg",
+      "sha": "e993a49cd9fef3d52d457f02dbb57746533743b0",
+      "size": 70883
+    },
+    {
+      "path": "site/previews/ebcdb80136936d7ed15b0bd182241b25.svg",
+      "sha": "64a742b48aa05788ed4dd13a8c4b2c3872cf4733",
+      "size": 99055
+    },
+    {
+      "path": "site/previews/f17b7ff66dae095cb8e9fc8decfe5743.svg",
+      "sha": "594e32de04f5831a7442c8977209b326aac91384",
+      "size": 70777
+    },
+    {
+      "path": "site/previews/fedf35f38b77b4d11e079a0cedbb28e6.svg",
+      "sha": "c4f0a4c8ce96ad3462d4016dc7bd88766328a8d1",
+      "size": 70699
+    },
+    {
+      "path": "site/previews/previews-data.json",
+      "sha": "958faf322dcffd21b6c1fb5fbfbe84f0ec60ab0b",
+      "size": 803586
+    }
+  ],
+  "additionalInputs": [
+    {
+      "path": "apps/web/assets/fonts/JetBrainsMono-OFL.txt",
+      "sha": "23a3dca4cc93af62900d5950f8e90e96090ce680",
+      "size": 4398
+    },
+    {
+      "path": "apps/web/assets/fonts/JetBrainsMono-Variable.woff2",
+      "sha": "6dce278e4c76abda2a64fbd19e0c5f7408cd3719",
+      "size": 46944
+    },
+    {
+      "path": "apps/web/assets/fonts/NotoSerifKR-OFL.txt",
+      "sha": "d952d62c065f3f35fb83a173496e90b21525aef3",
+      "size": 4301
+    },
+    {
+      "path": "apps/web/assets/fonts/NotoSerifKR-Variable.woff2",
+      "sha": "fd3f02981faab5c2f48ffb04e76229df16031799",
+      "size": 2057600
+    },
+    {
+      "path": "apps/web/assets/fonts/PretendardGOV-OFL.txt",
+      "sha": "ae8d98d30b254c1895f2693ddc5cc8f9868407f5",
+      "size": 4418
+    },
+    {
+      "path": "apps/web/assets/fonts/PretendardGOVVariable.woff2",
+      "sha": "5598c7d52dc9ecbb5e7c6ee933687b1a4f1dec37",
+      "size": 1753996
+    }
+  ],
+  "preparedArtifactFiles": [
+    {
+      "path": "site/previews/332438d3d1605341859143d0a27d5b87.svg",
+      "size": 71620,
+      "sha256": "ca2b69735581a0bc9b9e575c3535e4239c22a3dd6f2dc34fbe196c84406ff1ed"
+    },
+    {
+      "path": "site/previews/36ff62f42b812724c88bca14458bf761.svg",
+      "size": 96410,
+      "sha256": "4df913e8db05389c8ab44d45e217b92cbc53ada8bf3f9285bf1d807055f05427"
+    },
+    {
+      "path": "site/previews/46f86745c51e48f398771792367f0573.svg",
+      "size": 70463,
+      "sha256": "72a903bd822ec23ba2ca3e2f11955073175c22518ee9e94f5fe7426c6d73bc19"
+    },
+    {
+      "path": "site/previews/54a0e8c101669028081069f5fad69087.svg",
+      "size": 72138,
+      "sha256": "5a81d559af613743b89108fd7429c5b7af426b1226e2ce7fa34af7c34bb1d4ce"
+    },
+    {
+      "path": "site/previews/84bc438e32bc2db61df24cd6cad40a4c.svg",
+      "size": 70929,
+      "sha256": "b2ef29ec0aba157c37a8cc9a6d79bbbfbe2f8a043a8261098cf034061ea2d874"
+    },
+    {
+      "path": "site/previews/951dc626503883051a03dff4681a60cc.svg",
+      "size": 70626,
+      "sha256": "f0699c9a78ecff7f68eaa0187c3862a16e3ee96899108b9b4653ce53618457f6"
+    },
+    {
+      "path": "site/previews/9ea842c8829704ff9238c31295876df2.svg",
+      "size": 70722,
+      "sha256": "5df81e28e6886b3d4dfc8563d238ee60202338972de6cdbc7e56fcaf4d721ede"
+    },
+    {
+      "path": "site/previews/app-asset-index.json",
+      "size": 835,
+      "sha256": "f2a873469a3ddb224339c47f987efebf4304fdd47d79c8c02d9f7c88f5a23f62"
+    },
+    {
+      "path": "site/previews/b7ee1ccef24d45fa28807b774ccf9a90.svg",
+      "size": 70949,
+      "sha256": "a1d62d54d128f6ba46b18c298d3e08115fe454bb5c380368b456fdd3390a3b84"
+    },
+    {
+      "path": "site/previews/b82a29bac335eb8c7dbc447358e04bd5.svg",
+      "size": 70832,
+      "sha256": "6dd1bcfa24fc2d49989c1081472e595d4ca31031d2fd2d389317ea0d58594900"
+    },
+    {
+      "path": "site/previews/d6cedcde07aa0b3a81219369205909a8.svg",
+      "size": 71616,
+      "sha256": "7d116e87299e4567604b9392c93e07baaca48bd5b1fd8ae56ab1b6784f4aba9a"
+    },
+    {
+      "path": "site/previews/dab6760edb42fbb22b74e6ea87d37fea.svg",
+      "size": 99058,
+      "sha256": "a227c6b96ce14819061a8837d1ec4b56281d0cdccb094499350521cdad356792"
+    },
+    {
+      "path": "site/previews/e4c5e648c6ccaaa08c4383cec9ad8510.svg",
+      "size": 96413,
+      "sha256": "8fbbe8902a2dbdd80a12da17bdcb28f57c27f1c8f45d897d45e5e175ebc6e75f"
+    },
+    {
+      "path": "site/previews/e7017bf2087074a533768e4046d41d1c.svg",
+      "size": 70883,
+      "sha256": "f271f118ba9555da3d76b43d9b43e77bd6da2890e4a637820ad0da510a898f61"
+    },
+    {
+      "path": "site/previews/ebcdb80136936d7ed15b0bd182241b25.svg",
+      "size": 99055,
+      "sha256": "ae8975f31ed7ddb3c9b6873c3dc63fcb2f6897f390fd326ca5fb00c22f97fea7"
+    },
+    {
+      "path": "site/previews/f17b7ff66dae095cb8e9fc8decfe5743.svg",
+      "size": 70777,
+      "sha256": "875a80c768634d3183c28ec2250dc78460571d5f14e652a60a639ef07d18fe84"
+    },
+    {
+      "path": "site/previews/fedf35f38b77b4d11e079a0cedbb28e6.svg",
+      "size": 70699,
+      "sha256": "f15f9cc16ab313df0c1f02b9447b7d9bac0ea70039fe2daa15768185af35fac0"
+    },
+    {
+      "path": "site/previews/previews-data.json",
+      "size": 803586,
+      "sha256": "f864622a6730445ec5ae112354481748401d6ba4acb33ab58189c625a8df3d85"
+    }
+  ],
+  "note": "Materialize and verify the prepared build artifact before npm ci/build; do not commit the generated site or Core tarball."
+}

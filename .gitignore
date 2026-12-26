@@ -1,0 +1,8 @@
+node_modules/
+.next/
+apps/web/public/
+site/
+vendor/core.tgz
+docs/evidence/
+playwright-report/
+test-results/

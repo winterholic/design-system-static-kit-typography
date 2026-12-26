@@ -1,0 +1,88 @@
+{
+  "state": "LOCAL_CANDIDATE_VERIFIED_NOT_DEPLOYED",
+  "app": "typography",
+  "source": {
+    "repo": "winterholic/design-system-static-kit",
+    "commit": "58032727dd61ec5ef0f7a96d7652f72eb85fe1a1",
+    "tree": "41c9f0df2365553f86ab5422cd950ad889e050c5",
+    "engineVersion": "0.9.0/1.3.0",
+    "catalogVersion": "2.4.0",
+    "verifiedCandidateCommit": "e6222c69140b2d1a0631d011d43d2947d6fa9282",
+    "verifiedCandidateRuns": [
+      51607471671,
+      51607471930
+    ]
+  },
+  "coreSha256": "9fd00bc04d201ac2e43cc332e42485892c188f7069203add1941376aaaa65dbb",
+  "acceptance": [
+    "Type registry and scenario/context controls; real loaded fonts, fallback via ?fail=1, digest/license contract; preview and compare; Studio type+domain+device handoff survives host transition"
+  ],
+  "gates": [
+    "Create standalone lockfile and compare common dependency versions to legacy receipt.",
+    "Route/link ownership and cross-app URL/query roundtrip not adapted. No public deployment until strict navigation smoke passes.",
+    "Component/detail/API scope guards and specialist duplicate paths need app-specific owner mapping.",
+    "Run focused original browser tests against new per-app origins; legacy specs copied as references only.",
+    "Inspect desktop/mobile screenshots and keyboard/iframe behavior; physical devices and visual approval separate.",
+    "QA must be protected; noindex is not access control. Static QA artifact remains separate from other app repos."
+  ],
+  "legacyBrowserSpecs": [
+    "apps/web/e2e/helpers/select.mjs",
+    "apps/web/e2e/mobile-webkit.spec.mjs",
+    "apps/web/e2e/studio-type-scenario-handoff.spec.mjs",
+    "apps/web/e2e/typography-catalog.spec.mjs"
+  ],
+  "verifiedSourceFiles": 97,
+  "coreSourceTree": "ac941b1abf53a0ba7ca201e47a4f2d6f4ca7341f",
+  "coreSourceCommit": "4a4bc25bce6c89ea9180310d10dc338397fc4fcb",
+  "coreIdentityNote": "Exact 297 runtime files in identical Core SHA independently matched final main; app e695 to final main closure unchanged.",
+  "candidateWork": {
+    "state": "LOCAL_CANDIDATE_VERIFIED_NOT_DEPLOYED",
+    "notPublished": true
+  },
+  "localValidation": {
+    "state": "LOCAL_CANDIDATE_VERIFIED_NOT_DEPLOYED",
+    "source": {
+      "repo": "winterholic/design-system-static-kit",
+      "commit": "58032727dd61ec5ef0f7a96d7652f72eb85fe1a1",
+      "tree": "41c9f0df2365553f86ab5422cd950ad889e050c5",
+      "engineVersion": "0.9.0/1.3.0",
+      "catalogVersion": "2.4.0",
+      "verifiedCandidateCommit": "e6222c69140b2d1a0631d011d43d2947d6fa9282",
+      "verifiedCandidateRuns": [
+        51607471671,
+        51607471930
+      ]
+    },
+    "previousSource": {
+      "repo": "winterholic/design-system-static-kit",
+      "commit": "e695f6cb57dbd4f0dce790ca576928de478432c5",
+      "tree": "1979fc2f8b565db57747d2a48d3e84f227fa7602",
+      "engineVersion": "0.9.0/1.3.0",
+      "catalogVersion": "2.4.0"
+    },
+    "ownershipClosureUnchanged": {
+      "source": 68,
+      "generatedSource": 17,
+      "fonts": 6,
+      "tests": 4,
+      "generators": 0,
+      "catalogIds": 0,
+      "nonAppImports": 0
+    },
+    "exactOriginalBlobRecords": 97,
+    "exactRuntimeBlobMatches": 297,
+    "coreSha256": "9fd00bc04d201ac2e43cc332e42485892c188f7069203add1941376aaaa65dbb",
+    "recoverySha256": "a0e682bbcd3b3b6d6237e17b57d33a9fe1b5205f2049bc16a2f002043fc4eca2",
+    "notes": "Original ownership records independently checked against exact final main Git tree; restored standalone adaptations and scoped artifacts retained. No build/browser/deployment claim.",
+    "node": "22.24.0",
+    "nodeSha256": "72e21d4997cdf1d1b4046a02d2d8556a5efae6d1d734d077674bc6b1e83a117e",
+    "cleanNpmCi": "35 packages PASS",
+    "unit": "6/6 PASS after font route fix",
+    "typecheck": "PASS after fix",
+    "nextBuild": "PASS 5 static pages and owned route table, all three WOFF2 in actual NFT trace, no public WOFF2 duplicate",
+    "http": "41/41 selected actual SSR specimens, button/input and unowned link refusal; three exact raw font digests/license/MIME, each 200 and fail=1 404 no-store; 5 unowned routes and unknown font 404",
+    "browser": "13/13 actual Chromium158.0.8127.0 PASS, 12 original parity cases at 390/1280 (all 41 catalog signatures, 27 roles/weights/finance/languages, actual font load, max4 comparison/history/ERP, layout touch targets and overflow) + standalone owner smoke",
+    "fontFix": "3-file local adaptation: public binary duplicate excluded, existing route reads pinned assets/fonts, Next trace includes exact WOFF2; original font failure reproduced and logged separately",
+    "remaining": "Real configured sibling hosts, physical hardware, remote Git and hosting NOT_RUN/NOT_CREATED."
+  }
+}
