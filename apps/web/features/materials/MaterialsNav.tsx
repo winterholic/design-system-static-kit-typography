@@ -4,12 +4,14 @@ import {platformReady} from '@/features/platform/platform.server';
 import styles from './materials.module.css';
 
 const SECTIONS = [
-  {id: 'overview', href: '/materials', label: '개요'},
+  {id: 'overview', href: '/materials', label: '재료 개요'},
   {id: 'color', href: '/materials/palettes', label: '색상 작업대'},
   {id: 'typography', href: '/materials/typography', label: '타이포그래피'},
   {id: 'styles', href: '/materials/styles', label: '표면·모션·상태'},
   {id: 'foundations', href: '/materials/foundations', label: '기초 재료'},
-  {id: 'components', href: '/components', label: 'UI 부품·차트·레이아웃'},
+  {id: 'components', href: '/components', label: '컴포넌트'},
+  {id: 'charts', href: '/components?category=charts', label: '차트'},
+  {id: 'layouts', href: '/components?category=layouts', label: '레이아웃'},
 ] as const;
 export type MaterialsSection = (typeof SECTIONS)[number]['id'] | 'palettes';
 
