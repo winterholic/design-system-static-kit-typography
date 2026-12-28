@@ -2,6 +2,16 @@
 
 Static Kit에 관심을 가져 주셔서 고맙습니다. 아래 원칙을 지키는 기여만 병합합니다.
 
+## 디자인 작업의 필독 기준 (2026-12-28)
+
+디자인 재료, 페이지, 조립 규칙, 품질 검사, 툴킷 UI를 변경할 때 아래 Core 정본을 먼저 읽습니다.
+
+- [공통 설계 철학](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/DESIGN-PHILOSOPHY.md)
+- [디자인 의사결정 핸드북](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/design/DECISION-HANDBOOK.md) 및 [표현 계열](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/design/EXPRESSION-FAMILIES.md)
+- [품질 심사 규약](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/DESIGN-QUALITY-REVIEW.md) 및 [구현·공개 운영 규약](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/design/IMPLEMENTATION-GOVERNANCE.md)
+
+무의미한 과잉과 무의미한 제거를 모두 실패로 봅니다. 카드/장식 개수나 특정 스타일을 좋은 디자인의 절대 기준으로 사용하지 않습니다. 변경 전후 실제 화면에서 정보 위계, 사용 과업, 시각적 표현과 경험, 반응형, 기존 장점 보존 여부를 확인합니다. 새 품질 게이트는 구현 및 검증 전까지 통과를 주장하지 않습니다. 레거시 호환성과 신규 공개 추천 승인은 분리합니다.
+
 ## 먼저 알아 둘 것
 
 - **이슈로 먼저 이야기하세요.** 큰 변경은 구현 전에 방향을 맞춥니다. PR은 한 가지 목적으로 작게 만드세요.
