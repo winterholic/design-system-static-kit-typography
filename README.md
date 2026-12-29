@@ -10,7 +10,7 @@ Typography는 서체 시스템을 같은 제목과 본문으로 나란히 놓고
 
 ## 안에 있는 것
 
-- 서체 시스템 41개와 타입 프리셋 18개(Core 2.0.0 기준). 계열별 필터와 최대 4개 동시 비교.
+- 서체 시스템 41개와 타입 프리셋 4개(Core 2.1.0 기준). 계열별 필터, 최대 4개 동시 비교, 구조가 다른 타입 방향 9개의 같은 문장 비교(`?view=directions`).
 - 한 시스템의 역할 27개와 한글, 영문, 숫자, 코드가 섞인 본문 견본.
 - 라우트: `/materials/typography`와 그 아래의 상세, 견본, 비교 화면.
 
@@ -41,7 +41,7 @@ Node 22.x가 필요합니다. **이 저장소만 clone해서는 빌드되지 않
 
 | 입력 | 내용 | 확인 방법 |
 |---|---|---|
-| `vendor/core.tgz` | Core 2.0.0을 `npm pack`한 tarball | `MIGRATION-RECEIPT.json`의 `coreSha256` |
+| `vendor/core.tgz` | Core 2.1.0을 `npm pack`한 tarball | `MIGRATION-RECEIPT.json`의 `coreSha256` |
 | `site/` | 미리 생성한 미리보기와 카탈로그 산출물 | `ARTIFACT-REQUIREMENTS.json`의 파일별 크기와 SHA-256 |
 
 Core는 아직 npm에 게시되지 않았고, `site/`를 만드는 생성기도 공개 저장소에 없습니다. 이 점이 외부 기여자에게 가장 큰 제약이며, 해결 방법(Core 게시, 입력 재생성 도구 공개)은 아직 정해지지 않았습니다.
@@ -75,7 +75,7 @@ npm --workspace apps/web run start -- --port 3000
 [MIT License](LICENSE)입니다.
 
 ## Typography V2
-[상세 설계](docs/TYPOGRAPHY-V2.md) · [Material System V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md). 기존 서체·역할·숫자 체계 보존, 실제 로드된 폰트 및 다국어·표현력 검증. 설계 상태.
+[상세 설계](docs/TYPOGRAPHY-V2.md) · [Material System V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md). 기존 서체·역할·숫자 체계 보존, 실제 로드된 폰트 및 다국어·표현력 검증. 파일럿 진행: [2026-12-29 증거](docs/typography-v2-pilot-2026-12-29.md)(TY2-00, 02, 03, 04 일부).
 
 ## Performance V2 연계 (2026-12-29, 설계)
 [Performance Architecture V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/PERFORMANCE-ARCHITECTURE-V2.md) · [Artifact & Distribution](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/performance-v2/ARTIFACT-DISTRIBUTION.md). PF2-10: actual loaded-font representative captures, avoid loading every font on catalogue browse; selected font rights/fidelity/loading verified at detail/actual usage. 기존 기능과 실제 품질 유지, static-first/local-first, 별도 backend/DB 기본 도입 금지. 제품 구현 및 성능 검증/배포 미완료.

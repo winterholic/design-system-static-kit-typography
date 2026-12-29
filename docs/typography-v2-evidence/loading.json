@@ -1,0 +1,396 @@
+{
+ "browser": "Chromium 156.0.8078.4",
+ "platform": "darwin",
+ "origin": "http://127.0.0.1:3561",
+ "requests": {
+  "catalog": {
+   "total": 16,
+   "fontRequests": 0,
+   "fontBytes": 0,
+   "fonts": [],
+   "faces": [],
+   "heading": [
+    "Apple SD Gothic Neo:10",
+    "Seravek:1"
+   ]
+  },
+  "directions": {
+   "total": 14,
+   "fontRequests": 0,
+   "fontBytes": 0,
+   "fonts": [],
+   "faces": [],
+   "heading": [
+    "Apple SD Gothic Neo:10",
+    "Seravek:1"
+   ]
+  },
+  "specimen-off": {
+   "total": 11,
+   "fontRequests": 0,
+   "fontBytes": 0,
+   "fonts": [],
+   "faces": [],
+   "heading": [
+    "Apple SD Gothic Neo:10",
+    "Seravek:1"
+   ]
+  },
+  "specimen-on-pretendard": {
+   "total": 13,
+   "fontRequests": 2,
+   "fontBytes": 1802366,
+   "fonts": [
+    {
+     "url": "/fonts/JetBrainsMono-Variable.woff2",
+     "status": 200,
+     "bytes": 47656,
+     "cache": "public, max-age=31536000, immutable"
+    },
+    {
+     "url": "/fonts/PretendardGOVVariable.woff2",
+     "status": 200,
+     "bytes": 1754710,
+     "cache": "public, max-age=31536000, immutable"
+    }
+   ],
+   "faces": [
+    {
+     "family": "Pretendard GOV",
+     "status": "loaded",
+     "display": "swap",
+     "unicodeRange": "U+20-7E, U+A0-FF, U+1100-11FF, U+3130-318F, U+AC00-D7A3"
+    },
+    {
+     "family": "JetBrains Mono",
+     "status": "loaded",
+     "display": "swap",
+     "unicodeRange": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215"
+    }
+   ],
+   "heading": [
+    "Apple SD Gothic Neo:10",
+    "Seravek:1"
+   ]
+  },
+  "specimen-on-notoserif": {
+   "total": 12,
+   "fontRequests": 1,
+   "fontBytes": 2058314,
+   "fonts": [
+    {
+     "url": "/fonts/NotoSerifKR-Variable.woff2",
+     "status": 200,
+     "bytes": 2058314,
+     "cache": "public, max-age=31536000, immutable"
+    }
+   ],
+   "faces": [
+    {
+     "family": "Noto Serif KR",
+     "status": "loaded",
+     "display": "swap",
+     "unicodeRange": "U+1100-11FF, U+3130-318F, U+AC00-D7A3"
+    }
+   ],
+   "heading": [
+    "Apple SD Gothic Neo:10",
+    "Seravek:1"
+   ]
+  }
+ },
+ "fout": {
+  "delayMs": 2500,
+  "sampleAtMs": 600,
+  "during": {
+   "fonts": [
+    ".SF NS:38",
+    "Apple SD Gothic Neo:24"
+   ],
+   "status": [
+    "loading",
+    "loading"
+   ],
+   "visible": {
+    "visibility": "visible",
+    "opacity": "1",
+    "color": "rgb(24, 28, 33)",
+    "text": "한글과 English, 2026년 매"
+   }
+  },
+  "after": {
+   "fonts": [
+    "Pretendard GOV Variable[web]:61",
+    ".SF NS:1"
+   ],
+   "status": [
+    "loaded",
+    "loaded"
+   ]
+  },
+  "display": "swap"
+ },
+ "fontFailure": {
+  "fonts": [
+   ".SF NS:38",
+   "Apple SD Gothic Neo:24"
+  ],
+  "status": [
+   "error",
+   "error"
+  ],
+  "textVisible": "visible"
+ },
+ "mixedBoundary": {
+  "doc-handbook+webfont": {
+   "mixed": [
+    "Pretendard GOV Variable[web]:55",
+    ".SF NS:2"
+   ],
+   "code": [
+    "Menlo:1",
+    "JetBrains Mono[web]:27",
+    "Apple SD Gothic Neo:2"
+   ]
+  },
+  "doc-handbook": {
+   "mixed": [
+    ".SF NS:51",
+    "Apple SD Gothic Neo:6"
+   ],
+   "code": [
+    "Menlo:28",
+    "Apple SD Gothic Neo:2"
+   ]
+  },
+  "doc-essay+webfont": {
+   "mixed": [
+    "Noto Serif KR[web]:6",
+    "Iowan Old Style:50",
+    "AppleMyungjo:1"
+   ],
+   "code": [
+    "Menlo:28",
+    "Apple SD Gothic Neo:2"
+   ]
+  },
+  "doc-essay": {
+   "mixed": [
+    "Iowan Old Style:50",
+    "AppleMyungjo:7"
+   ],
+   "code": [
+    "Menlo:28",
+    "Apple SD Gothic Neo:2"
+   ]
+  },
+  "mkt-atelier": {
+   "mixed": [
+    "Seravek:50",
+    "Apple SD Gothic Neo:7"
+   ],
+   "code": [
+    "Menlo:28",
+    "Apple SD Gothic Neo:2"
+   ]
+  },
+  "work-console": {
+   "mixed": [
+    ".SF NS:51",
+    "Apple SD Gothic Neo:6"
+   ],
+   "code": [
+    "Menlo:28",
+    "Apple SD Gothic Neo:2"
+   ]
+  }
+ },
+ "zoom": {
+  "directions@100%": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "directions@100%+spacing": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "specimen@100%": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "specimen@100%+spacing": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "catalog@100%": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "catalog@100%+spacing": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "directions@200%": {
+   "scrollW": 720,
+   "clientW": 720,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "directions@200%+spacing": {
+   "scrollW": 720,
+   "clientW": 720,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "specimen@200%": {
+   "scrollW": 720,
+   "clientW": 720,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "specimen@200%+spacing": {
+   "scrollW": 720,
+   "clientW": 720,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "catalog@200%": {
+   "scrollW": 720,
+   "clientW": 720,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "catalog@200%+spacing": {
+   "scrollW": 720,
+   "clientW": 720,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기"
+   ],
+   "clippedCount": 1,
+   "elementsPastRight": 0
+  },
+  "directions@400%": {
+   "scrollW": 320,
+   "clientW": 320,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기",
+    "span.visually-hidden: 열기"
+   ],
+   "clippedCount": 2,
+   "elementsPastRight": 0
+  },
+  "directions@400%+spacing": {
+   "scrollW": 320,
+   "clientW": 320,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기",
+    "span.visually-hidden: 열기"
+   ],
+   "clippedCount": 2,
+   "elementsPastRight": 39
+  },
+  "specimen@400%": {
+   "scrollW": 320,
+   "clientW": 320,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기",
+    "span.visually-hidden: 열기"
+   ],
+   "clippedCount": 2,
+   "elementsPastRight": 0
+  },
+  "specimen@400%+spacing": {
+   "scrollW": 320,
+   "clientW": 320,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기",
+    "span.visually-hidden: 열기"
+   ],
+   "clippedCount": 2,
+   "elementsPastRight": 0
+  },
+  "catalog@400%": {
+   "scrollW": 320,
+   "clientW": 320,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기",
+    "span.visually-hidden: 열기"
+   ],
+   "clippedCount": 2,
+   "elementsPastRight": 0
+  },
+  "catalog@400%+spacing": {
+   "scrollW": 320,
+   "clientW": 320,
+   "horizontalScroll": false,
+   "clippedText": [
+    "a.visually-hidden: 본문으로 건너뛰기",
+    "span.visually-hidden: 열기"
+   ],
+   "clippedCount": 2,
+   "elementsPastRight": 0
+  }
+ }
+}

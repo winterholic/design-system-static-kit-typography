@@ -1,0 +1,471 @@
+{
+ "axes": [
+  "headClass",
+  "bodyClass",
+  "hangulHead",
+  "hangulBody",
+  "widthBucket",
+  "numerals",
+  "ratioBucket",
+  "readBucket",
+  "weightBucket",
+  "scriptSplit"
+ ],
+ "ids": [
+  "operational-dense",
+  "geometric-brand",
+  "editorial-literary",
+  "premium-restrained",
+  "condensed-commerce",
+  "slab-display",
+  "financial-numeric",
+  "rounded-soft",
+  "pinned-multilingual"
+ ],
+ "reps": [
+  {
+   "id": "operational-dense",
+   "system": "work-console",
+   "webfonts": false,
+   "headClass": "neutral",
+   "bodyClass": "sans",
+   "hangulHead": "gothic",
+   "hangulBody": "gothic",
+   "widthBucket": "normal",
+   "numerals": "tabular",
+   "ratioBucket": "compact",
+   "readBucket": "ui",
+   "weightBucket": "bold",
+   "scriptSplit": true,
+   "headEmW": 0.545,
+   "ratio": 2.64,
+   "bodyPx": 14,
+   "bodyLh": 1.55,
+   "headFont": "Helvetica Neue",
+   "bodyFont": ".SF NS",
+   "digitSpread": 0
+  },
+  {
+   "id": "geometric-brand",
+   "system": "mkt-brand",
+   "webfonts": false,
+   "headClass": "geometric",
+   "bodyClass": "sans",
+   "hangulHead": "gothic",
+   "hangulBody": "gothic",
+   "widthBucket": "normal",
+   "numerals": "proportional",
+   "ratioBucket": "mid",
+   "readBucket": "reading",
+   "weightBucket": "bold",
+   "scriptSplit": true,
+   "headEmW": 0.5652,
+   "ratio": 4.21,
+   "bodyPx": 19,
+   "bodyLh": 1.7,
+   "headFont": "Avenir Next",
+   "bodyFont": "Avenir Next",
+   "digitSpread": 0
+  },
+  {
+   "id": "editorial-literary",
+   "system": "doc-essay",
+   "webfonts": false,
+   "headClass": "text-serif",
+   "bodyClass": "serif",
+   "hangulHead": "myungjo",
+   "hangulBody": "myungjo",
+   "widthBucket": "normal",
+   "numerals": "proportional",
+   "ratioBucket": "mid",
+   "readBucket": "reading",
+   "weightBucket": "semi",
+   "scriptSplit": true,
+   "headEmW": 0.5547,
+   "ratio": 3.37,
+   "bodyPx": 19,
+   "bodyLh": 1.8,
+   "headFont": "Iowan Old Style",
+   "bodyFont": "Iowan Old Style",
+   "digitSpread": 0.2933
+  },
+  {
+   "id": "premium-restrained",
+   "system": "mkt-atelier",
+   "webfonts": false,
+   "headClass": "high-contrast-serif",
+   "bodyClass": "sans",
+   "hangulHead": "myungjo",
+   "hangulBody": "gothic",
+   "widthBucket": "normal",
+   "numerals": "proportional",
+   "ratioBucket": "mid",
+   "readBucket": "reading",
+   "weightBucket": "light",
+   "scriptSplit": true,
+   "headEmW": 0.5203,
+   "ratio": 4.06,
+   "bodyPx": 17,
+   "bodyLh": 1.8,
+   "headFont": "Didot",
+   "bodyFont": "Seravek",
+   "digitSpread": 0.4505
+  },
+  {
+   "id": "condensed-commerce",
+   "system": "shop-catalog",
+   "webfonts": false,
+   "headClass": "condensed",
+   "bodyClass": "sans",
+   "hangulHead": "gothic",
+   "hangulBody": "gothic",
+   "widthBucket": "condensed",
+   "numerals": "tabular",
+   "ratioBucket": "mid",
+   "readBucket": "ui",
+   "weightBucket": "bold",
+   "scriptSplit": true,
+   "headEmW": 0.4714,
+   "ratio": 3.4,
+   "bodyPx": 15,
+   "bodyLh": 1.55,
+   "headFont": "Avenir Next Condensed",
+   "bodyFont": ".SF NS",
+   "digitSpread": 0
+  },
+  {
+   "id": "slab-display",
+   "system": "work-dev-product",
+   "webfonts": false,
+   "headClass": "slab",
+   "bodyClass": "sans",
+   "hangulHead": "myungjo",
+   "hangulBody": "gothic",
+   "widthBucket": "wide",
+   "numerals": "tabular",
+   "ratioBucket": "dramatic",
+   "readBucket": "ui",
+   "weightBucket": "bold",
+   "scriptSplit": true,
+   "headEmW": 0.6047,
+   "ratio": 5.71,
+   "bodyPx": 14,
+   "bodyLh": 1.55,
+   "headFont": "Rockwell",
+   "bodyFont": "Seravek",
+   "digitSpread": 0
+  },
+  {
+   "id": "financial-numeric",
+   "system": "work-finance-terminal",
+   "webfonts": false,
+   "headClass": "text-serif",
+   "bodyClass": "sans",
+   "hangulHead": "myungjo",
+   "hangulBody": "gothic",
+   "widthBucket": "normal",
+   "numerals": "tabular",
+   "ratioBucket": "mid",
+   "readBucket": "ui",
+   "weightBucket": "bold",
+   "scriptSplit": true,
+   "headEmW": 0.5343,
+   "ratio": 4.07,
+   "bodyPx": 14,
+   "bodyLh": 1.55,
+   "headFont": "Charter",
+   "bodyFont": "Seravek",
+   "digitSpread": 0
+  },
+  {
+   "id": "rounded-soft",
+   "system": "mobile-app",
+   "webfonts": false,
+   "headClass": "rounded",
+   "bodyClass": "sans",
+   "hangulHead": "round",
+   "hangulBody": "round",
+   "widthBucket": "normal",
+   "numerals": "tabular",
+   "ratioBucket": "compact",
+   "readBucket": "reading",
+   "weightBucket": "bold",
+   "scriptSplit": true,
+   "headEmW": 0.5609,
+   "ratio": 2.41,
+   "bodyPx": 17,
+   "bodyLh": 1.6,
+   "headFont": "Hiragino Maru Gothic ProN",
+   "bodyFont": "Hiragino Maru Gothic ProN",
+   "digitSpread": 0
+  },
+  {
+   "id": "pinned-multilingual",
+   "system": "doc-handbook",
+   "webfonts": true,
+   "headClass": "neutral",
+   "bodyClass": "sans",
+   "hangulHead": "pinned-pretendard",
+   "hangulBody": "pinned-pretendard",
+   "widthBucket": "normal",
+   "numerals": "tabular",
+   "ratioBucket": "mid",
+   "readBucket": "reading",
+   "weightBucket": "bold",
+   "scriptSplit": false,
+   "headEmW": 0.5456,
+   "ratio": 3,
+   "bodyPx": 17,
+   "bodyLh": 1.7,
+   "headFont": "Pretendard GOV Variable[web]",
+   "bodyFont": "Pretendard GOV Variable[web]",
+   "digitSpread": 0
+  }
+ ],
+ "matrix": [
+  [
+   0,
+   4,
+   8,
+   6,
+   3,
+   4,
+   3,
+   4,
+   5
+  ],
+  [
+   4,
+   0,
+   5,
+   3,
+   4,
+   6,
+   4,
+   5,
+   5
+  ],
+  [
+   8,
+   5,
+   0,
+   4,
+   8,
+   8,
+   5,
+   7,
+   7
+  ],
+  [
+   6,
+   3,
+   4,
+   0,
+   6,
+   6,
+   4,
+   6,
+   6
+  ],
+  [
+   3,
+   4,
+   8,
+   6,
+   0,
+   4,
+   3,
+   6,
+   6
+  ],
+  [
+   4,
+   6,
+   8,
+   6,
+   4,
+   0,
+   3,
+   6,
+   7
+  ],
+  [
+   3,
+   4,
+   5,
+   4,
+   3,
+   3,
+   0,
+   5,
+   5
+  ],
+  [
+   4,
+   5,
+   7,
+   6,
+   6,
+   6,
+   5,
+   0,
+   5
+  ],
+  [
+   5,
+   5,
+   7,
+   6,
+   6,
+   7,
+   5,
+   5,
+   0
+  ]
+ ],
+ "failures": [],
+ "nearCheck": [
+  {
+   "direction": "operational-dense",
+   "system": "tech-erp",
+   "differingAxes": 1,
+   "axes": [
+    "readBucket"
+   ]
+  },
+  {
+   "direction": "operational-dense",
+   "system": "work-insight",
+   "differingAxes": 1,
+   "axes": [
+    "headClass"
+   ]
+  },
+  {
+   "direction": "geometric-brand",
+   "system": "work-product-geometric",
+   "differingAxes": 2,
+   "axes": [
+    "numerals",
+    "readBucket"
+   ]
+  },
+  {
+   "direction": "geometric-brand",
+   "system": "work-product-humanist",
+   "differingAxes": 2,
+   "axes": [
+    "headClass",
+    "readBucket"
+   ]
+  },
+  {
+   "direction": "editorial-literary",
+   "system": "doc-newsroom",
+   "differingAxes": 2,
+   "axes": [
+    "numerals",
+    "weightBucket"
+   ]
+  },
+  {
+   "direction": "editorial-literary",
+   "system": "mobile-reader",
+   "differingAxes": 2,
+   "axes": [
+    "ratioBucket",
+    "weightBucket"
+   ]
+  },
+  {
+   "direction": "premium-restrained",
+   "system": "doc-magazine",
+   "differingAxes": 2,
+   "axes": [
+    "readBucket",
+    "weightBucket"
+   ]
+  },
+  {
+   "direction": "premium-restrained",
+   "system": "doc-modern",
+   "differingAxes": 2,
+   "axes": [
+    "readBucket",
+    "weightBucket"
+   ]
+  },
+  {
+   "direction": "premium-restrained",
+   "system": "shop-boutique",
+   "differingAxes": 2,
+   "axes": [
+    "headClass",
+    "weightBucket"
+   ]
+  },
+  {
+   "direction": "condensed-commerce",
+   "system": "mkt-exp-retro",
+   "differingAxes": 1,
+   "axes": [
+    "ratioBucket"
+   ]
+  },
+  {
+   "direction": "condensed-commerce",
+   "system": "work-finance-numeric",
+   "differingAxes": 1,
+   "axes": [
+    "weightBucket"
+   ]
+  },
+  {
+   "direction": "slab-display",
+   "system": "doc-edu-friendly",
+   "differingAxes": 1,
+   "axes": [
+    "weightBucket"
+   ]
+  },
+  {
+   "direction": "slab-display",
+   "system": "work-dev-console",
+   "differingAxes": 1,
+   "axes": [
+    "weightBucket"
+   ]
+  },
+  {
+   "direction": "slab-display",
+   "system": "work-exp-brutalist",
+   "differingAxes": 1,
+   "axes": [
+    "headClass"
+   ]
+  },
+  {
+   "direction": "financial-numeric",
+   "system": "mobile-accessible",
+   "differingAxes": 0,
+   "axes": []
+  },
+  {
+   "direction": "financial-numeric",
+   "system": "work-product-neutral",
+   "differingAxes": 1,
+   "axes": [
+    "ratioBucket"
+   ]
+  },
+  {
+   "direction": "financial-numeric",
+   "system": "work-enterprise-formal",
+   "differingAxes": 2,
+   "axes": [
+    "bodyClass",
+    "hangulBody"
+   ]
+  }
+ ]
+}

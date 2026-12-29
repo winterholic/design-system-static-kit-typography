@@ -1,0 +1,71 @@
+{
+ "note": "합성 데이터 측정. Node v26.9.0",
+ "cases": {
+  "41": {
+   "page": {
+    "p50ms": 0,
+    "p95ms": 0.01
+   },
+   "filterQ": {
+    "p50ms": 0.01,
+    "p95ms": 0.01
+   },
+   "filterFam": {
+    "p50ms": 0,
+    "p95ms": 0.02
+   },
+   "filterBoth": {
+    "p50ms": 0,
+    "p95ms": 0.01
+   }
+  },
+  "1000": {
+   "page": {
+    "p50ms": 0,
+    "p95ms": 0.01
+   },
+   "filterQ": {
+    "p50ms": 0.23,
+    "p95ms": 0.3
+   },
+   "filterFam": {
+    "p50ms": 0.02,
+    "p95ms": 0.04
+   },
+   "filterBoth": {
+    "p50ms": 0.04,
+    "p95ms": 0.07
+   }
+  },
+  "10000": {
+   "page": {
+    "p50ms": 0.02,
+    "p95ms": 0.03
+   },
+   "filterQ": {
+    "p50ms": 2.25,
+    "p95ms": 2.62
+   },
+   "filterFam": {
+    "p50ms": 0.18,
+    "p95ms": 0.18
+   },
+   "filterBoth": {
+    "p50ms": 0.4,
+    "p95ms": 0.43
+   }
+  }
+ },
+ "coreReal": {
+  "systems": 41,
+  "listAllMs": 0.1,
+  "specimenP50ms": 0.095,
+  "specimenP95ms": 0.228,
+  "specimenTotalMs": 7.5,
+  "perPageSpecimens24Ms": 2.3
+ },
+ "projection": {
+  "specimensPerPage": 24,
+  "note": "카드마다 specimen 1회라 쪽당 비용은 레코드 수와 무관. 필터는 전체 레코드를 문자열로 합쳐 훑으므로 O(n)."
+ }
+}
