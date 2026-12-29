@@ -76,3 +76,6 @@ npm --workspace apps/web run start -- --port 3000
 
 ## Typography V2
 [상세 설계](docs/TYPOGRAPHY-V2.md) · [Material System V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md). 기존 서체·역할·숫자 체계 보존, 실제 로드된 폰트 및 다국어·표현력 검증. 설계 상태.
+
+## Performance V2 연계 (2026-12-29, 설계)
+[Performance Architecture V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/PERFORMANCE-ARCHITECTURE-V2.md) · [Artifact & Distribution](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/performance-v2/ARTIFACT-DISTRIBUTION.md). PF2-10: actual loaded-font representative captures, avoid loading every font on catalogue browse; selected font rights/fidelity/loading verified at detail/actual usage. 기존 기능과 실제 품질 유지, static-first/local-first, 별도 backend/DB 기본 도입 금지. 제품 구현 및 성능 검증/배포 미완료.
