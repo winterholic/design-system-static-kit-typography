@@ -1,0 +1,12 @@
+distinct font stacks (display/body/numeric/code roles): 16
+near-duplicate pairs (same effective faces, near scale): []
+same effective head+body pair: []
+webfont-on effective body face groups: {"Iowan Old Style":["doc-essay"],"Pretendard GOV Variable[web]":["doc-handbook","mkt-brand","mkt-launch","mobile-feed","work-insight"],"Times New Roman":["doc-newsroom"],"Seravek":["mkt-atelier"],"Charter":["mobile-reader","work-enterprise-formal"],".SF NS":["shop-boutique","work-dev-console"]}
+KO high-contrast serif display (Hangul voice != myungjo/AppleMyungjo generic): 6 systems, all Hangul glyphs come from AppleMyungjo
+condensed latin heads [id, latin em/char, hangul em/char]: [["mkt-exp-retro",0.4714,0.7225],["shop-catalog",0.4714,0.7225],["work-finance-numeric",0.4401,0.7214]]
+distinct Hangul glyph fonts used by display/body across 41 (system mode): ["Apple SD Gothic Neo","AppleMyungjo"]
+numeric role font differs from body font in 14 of 41 systems
+code face distinct: ["Menlo"]
+tabular count 28 proportional 13
+declared proportional but measured digit widths equal: ["mkt-brand","work-product-humanist"]
+declared tabular but measured spread>1%: []

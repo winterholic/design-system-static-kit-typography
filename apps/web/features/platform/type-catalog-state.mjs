@@ -54,7 +54,7 @@ export function typeCatalogFamily(item) {
 // one focused workspace; a bare entry is the lightweight catalog.
 export function readTypeWorkspace(params) {
   const view = params.get('view');
-  if (['catalog','specimen','compare'].includes(view)) return view;
+  if (['catalog','specimen','compare','directions'].includes(view)) return view;
   if (params.has('system') || params.has('with')) return 'legacy';
   return 'catalog';
 }

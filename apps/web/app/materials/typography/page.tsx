@@ -16,6 +16,7 @@ import {TypeCompare, TYPE_COMPARE_SCENARIOS, type TypeQuery} from '@/features/pl
 import {typeDomainContext, typeDomainScenario} from '@/features/platform/type-scenarios.mjs';
 import {shortId, first} from '@/features/platform/labels';
 import {legacyTypeCatalogHref, normalizeTypeSelection, typeCatalogFamily, typeCatalogHref, typeCatalogMode, typeCatalogPage, TYPE_CATALOG_PAGE_SIZE, readTypeWorkspace} from '@/features/platform/type-catalog-state.mjs';
+import {TypeDirections} from '@/features/typography/TypeDirections';
 import styles from '@/features/platform/platform.module.css';
 
 export const metadata = {title: '타이포그래피 · Materials', description: '41개 타이포 시스템을 같은 문장으로 찾고, Core Specimen과 네 시스템 비교로 확인합니다.'};
@@ -114,7 +115,9 @@ export default async function TypographyPage({searchParams}: {searchParams: Prom
       <Link href={typeCatalogHref(rawQuery, {view: 'catalog'})} prefetch={false} aria-current={workspace === 'catalog' ? 'page' : undefined}>카탈로그</Link>
       <Link href={typeCatalogHref(rawQuery, {view: 'specimen'})} prefetch={false} aria-current={workspace === 'specimen' ? 'page' : undefined}>상세 Specimen</Link>
       <Link href={typeCatalogHref(rawQuery, {view: 'compare'})} prefetch={false} aria-current={workspace === 'compare' ? 'page' : undefined}>비교 ({selection.length}/4)</Link>
+      <Link href={typeCatalogHref(rawQuery, {view: 'directions'})} prefetch={false} aria-current={workspace === 'directions' ? 'page' : undefined}>타입 방향</Link>
     </nav>
+    {workspace === 'directions' ? <TypeDirections webfonts={webfontsOn} rawQuery={rawQuery} /> : null}
     {showCatalog ? <>
     {workspace === 'catalog' && selection.length ? <p className={styles.meta}>선택한 {selection.length}개 시스템 · <Link href={typeCatalogHref(rawQuery, {view: 'compare'})} prefetch={false}>비교 결과 바로 보기</Link></p> : null}
     <p className={styles.meta}>전체 {all.length}개 시스템 · 첫 화면은 최대 {TYPE_CATALOG_PAGE_SIZE}개 카드만 읽습니다. 타이포 데이터와 상세 Specimen은 카드 목록에서 컴파일하지 않습니다.</p>
