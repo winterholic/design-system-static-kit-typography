@@ -73,3 +73,6 @@ npm --workspace apps/web run start -- --port 3000
 ## 라이선스
 
 [MIT License](LICENSE)입니다.
+
+## Typography V2
+[상세 설계](docs/TYPOGRAPHY-V2.md) · [Material System V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md). 기존 서체·역할·숫자 체계 보존, 실제 로드된 폰트 및 다국어·표현력 검증. 설계 상태.
