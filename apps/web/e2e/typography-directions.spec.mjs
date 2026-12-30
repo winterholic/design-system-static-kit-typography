@@ -39,3 +39,44 @@ for (const viewport of [{name: '1440px', width: 1440, height: 900}, {name: '390p
     });
   });
 }
+
+// 한글 웹폰트 시스템 4개(Core v2-0022, opt-in): 기본은 파일 0건, 켜면 굵기별 파일만 200으로 받고 실제로 로드된다.
+test.describe('한글 웹폰트 시스템', () => {
+  for (const viewport of [{name: '1440px', width: 1440, height: 900}, {name: '390px', width: 390, height: 844}]) {
+    test(`기본은 폰트 0건, 켜면 Plex·Nanum이 로드된다 (${viewport.name})`, async ({page}) => {
+      await page.setViewportSize({width: viewport.width, height: viewport.height});
+      const requests = [];
+      page.on('response', r => { if (r.url().includes('/fonts/')) requests.push({status: r.status(), file: new URL(r.url()).pathname.split('/').pop()}); });
+      await page.goto('/materials/typography?view=directions', {waitUntil: 'networkidle'});
+      const cards = page.locator('[data-testid="type-korean-webfont-grid"] > li');
+      await expect(cards).toHaveCount(4);
+      await expect(page.locator('[data-direction]')).toHaveCount(9);
+      expect(requests, '기본 화면은 폰트 0건').toEqual([]);
+      expect(await page.evaluate(() => [...document.fonts].filter(f => f.status === 'loaded').length)).toBe(0);
+      await expect(page.locator('[data-testid="direction-webfont-off"]').first()).toBeVisible();
+
+      await page.goto('/materials/typography?view=directions&webfonts=1', {waitUntil: 'networkidle'});
+      await page.evaluate(() => document.fonts.ready);
+      const files = [...new Set(requests.map(r => r.file))].sort();
+      for (const f of ['IBMPlexSansKR-Regular.woff2', 'IBMPlexSansKR-SemiBold.woff2', 'IBMPlexSansKR-Bold.woff2', 'NanumMyeongjo-Regular.woff2', 'NanumMyeongjo-Bold.woff2']) expect(files).toContain(f);
+      expect(requests.every(r => r.status === 200), JSON.stringify(requests)).toBe(true);
+      const loaded = await page.evaluate(() => [...document.fonts].filter(f => f.status === 'loaded').map(f => `${f.family} ${f.weight}`));
+      expect(loaded).toContain('IBM Plex Sans KR 400');
+      expect(loaded).toContain('Nanum Myeongjo 400');
+      expect(loaded).toContain('Nanum Myeongjo 700');
+      expect(await page.evaluate(() => document.fonts.check('16px "IBM Plex Sans KR"', '₩128,400,000 −3.2%'))).toBe(true);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+    });
+  }
+
+  test('허용 목록 밖 파일명은 404, 허용된 파일과 OFL 원문은 200', async ({request}) => {
+    for (const name of ['IBMPlexSansKR-Light.woff2', 'NanumMyeongjo-ExtraBold.woff2', 'unknown.woff2', '..%2Fpackage.json']) expect((await request.get(`/fonts/${name}`)).status(), name).toBe(404);
+    for (const name of ['IBMPlexSansKR-Medium.woff2', 'NanumMyeongjo-Bold.woff2']) {
+      const res = await request.get(`/fonts/${name}`);
+      expect(res.status(), name).toBe(200);
+      expect(res.headers()['content-type']).toBe('font/woff2');
+    }
+    expect((await request.get('/fonts/IBMPlexSansKR-Regular.woff2?fail=1')).status()).toBe(404);
+    for (const name of ['IBMPlexSansKR-OFL.txt', 'NanumMyeongjo-OFL.txt']) expect((await request.get(`/fonts/${name}`)).status(), name).toBe(200);
+  });
+});

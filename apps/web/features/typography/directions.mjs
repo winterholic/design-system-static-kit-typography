@@ -14,3 +14,12 @@ export const DIRECTIONS = Object.freeze([
 ]);
 export const directionOf = id => DIRECTIONS.find(item => item.id === id);
 export const directionBySystem = system => DIRECTIONS.find(item => item.system === system);
+
+// 한글 웹폰트 시스템(Core v2-0022). 추천 후보에서 빠지는 opt-in 태그라 id를 지정할 때만 쓰인다.
+// 측정 방향이 아니므로 구조축 차이 규칙과 위 9개 방향 수에 넣지 않고, 같은 말뭉치로 따로 보인다.
+export const KOREAN_WEBFONT_SYSTEMS = Object.freeze([
+  {id: 'plex-ledger', label: '플렉스 원장', system: 'work-plex-ledger', webfonts: true, intent: 'IBM Plex Sans KR 한 가족. 대시보드·표·폼, 고정폭 숫자. ₩와 −가 원본 글리프로 그려진다.'},
+  {id: 'plex-guide', label: '플렉스 안내서', system: 'doc-plex-guide', webfonts: true, intent: 'IBM Plex Sans KR 한 가족으로 쓴 문서·교육용 안내서.'},
+  {id: 'myeongjo-report', label: '명조 보고서', system: 'doc-myeongjo-report', webfonts: true, intent: '제목·본문은 Nanum Myeongjo, 숫자·표는 IBM Plex Sans KR. 나눔명조 원본에는 −(U+2212) 글리프가 없어 −는 시스템 서체가 그린다.'},
+  {id: 'myeongjo-essay', label: '명조 에세이', system: 'doc-myeongjo-essay', webfonts: true, intent: '긴 글용. 제목·본문은 Nanum Myeongjo, 숫자는 IBM Plex Sans KR 비례폭. 나눔명조 원본에는 −(U+2212) 글리프가 없다.'},
+]);

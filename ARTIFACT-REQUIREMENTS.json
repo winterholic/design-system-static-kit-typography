@@ -101,6 +101,31 @@
   ],
   "additionalInputs": [
     {
+      "path": "apps/web/assets/fonts/IBMPlexSansKR-Bold.woff2",
+      "sha": "9676aa6de4090167bdfb9e9e946a7c3029e7fdb0",
+      "size": 373216
+    },
+    {
+      "path": "apps/web/assets/fonts/IBMPlexSansKR-Medium.woff2",
+      "sha": "a7105d44302f5ecb6e1068423d9e9772b34ef78b",
+      "size": 442460
+    },
+    {
+      "path": "apps/web/assets/fonts/IBMPlexSansKR-OFL.txt",
+      "sha": "c35c4c618fab33da8695177b3a6cefe0810b7b28",
+      "size": 4456
+    },
+    {
+      "path": "apps/web/assets/fonts/IBMPlexSansKR-Regular.woff2",
+      "sha": "505cd6c59ed41e78d70c9aa8651ccf0e60862238",
+      "size": 441260
+    },
+    {
+      "path": "apps/web/assets/fonts/IBMPlexSansKR-SemiBold.woff2",
+      "sha": "6ab88d4ba45e77f1be223480a51946d8de83f571",
+      "size": 437148
+    },
+    {
       "path": "apps/web/assets/fonts/JetBrainsMono-OFL.txt",
       "sha": "23a3dca4cc93af62900d5950f8e90e96090ce680",
       "size": 4398
@@ -109,6 +134,21 @@
       "path": "apps/web/assets/fonts/JetBrainsMono-Variable.woff2",
       "sha": "6dce278e4c76abda2a64fbd19e0c5f7408cd3719",
       "size": 46944
+    },
+    {
+      "path": "apps/web/assets/fonts/NanumMyeongjo-Bold.woff2",
+      "sha": "d0d0de08459c98272a50880fae259b45ef0b2913",
+      "size": 608768
+    },
+    {
+      "path": "apps/web/assets/fonts/NanumMyeongjo-OFL.txt",
+      "sha": "f1277166eb2e0a38c6a487149827c5c3b34d4e2b",
+      "size": 4497
+    },
+    {
+      "path": "apps/web/assets/fonts/NanumMyeongjo-Regular.woff2",
+      "sha": "126b30932a55adf6b29c542110756fcd8ab27d05",
+      "size": 536732
     },
     {
       "path": "apps/web/assets/fonts/NotoSerifKR-OFL.txt",

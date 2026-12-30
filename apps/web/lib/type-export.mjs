@@ -34,7 +34,7 @@ function fontNotes(source) {
   if (!fonts.length) return [];
   return [
     '번들 웹폰트 라이선스',
-    ...fonts.map(f => `- ${f.family}: ${f.license} · 파일 ${f.file} · 원본 ${f.source}`),
+    ...fonts.map(f => `- ${f.family}: ${f.license} · 파일 ${(f.files?.length ? f.files : [{file: f.file}]).map(x => x.file).join(', ')} · 원본 ${f.source}`),
     '글꼴 파일은 라이선스 문구와 함께 배포해야 합니다. 이 Lab의 /fonts/<파일> 경로에서 내려받을 수 있습니다.',
   ];
 }

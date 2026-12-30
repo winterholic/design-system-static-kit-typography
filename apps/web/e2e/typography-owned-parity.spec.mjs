@@ -47,9 +47,9 @@ for (const viewport of VIEWPORTS) {
   test.describe(viewport.name, () => {
     test.use({viewport: {width: viewport.width, height: viewport.height}});
 
-    test('전체 카탈로그: 41종이 같은 제목·본문으로 서로 다른 서체·크기를 보이고 첫 화면은 24개 이하다', async ({page}) => {
+    test('전체 카탈로그: 45종이 같은 제목·본문으로 서로 다른 서체·크기를 보이고 첫 화면은 24개 이하다', async ({page}) => {
       await page.goto('/materials/typography');
-      await expect(page.getByTestId('type-catalog-count')).toContainText('41개 결과');
+      await expect(page.getByTestId('type-catalog-count')).toContainText('45개 결과');
       const cards = page.getByTestId('type-catalog-grid').locator('> li');
       await expect(cards).toHaveCount(24);
       await noHorizontalOverflow(page);
@@ -67,13 +67,18 @@ for (const viewport of VIEWPORTS) {
       }));
       const rows = await readCards();
       await page.goto('/materials/typography?page=2');
-      await expect(cards).toHaveCount(17);
+      await expect(cards).toHaveCount(21);
       rows.push(...await readCards());
-      expect(rows).toHaveLength(41);
-      expect(new Set(rows.map(row => row.id)).size).toBe(41);
+      expect(rows).toHaveLength(45);
+      expect(new Set(rows.map(row => row.id)).size).toBe(45);
       expect(new Set(rows.map(row => row.titleText)).size, '같은 제목 샘플').toBe(1);
       expect(new Set(rows.map(row => row.bodyText)).size, '같은 본문 샘플').toBe(1);
-      expect(new Set(rows.map(row => row.signature)).size, '41종의 계산된 서체·크기·굵기·행간·자간 조합이 모두 다르다').toBe(41);
+      // 웹폰트를 끈 카탈로그 카드에서 doc-myeongjo-essay(Core opt-in)는 doc-essay와 서체 스택·크기·굵기·행간·자간이 모두 같다(관찰, 2026-12-30).
+      // 그 한 쌍 외의 44종은 모두 다르다. 다른 쌍이 같아지면 이 시험이 깨진다.
+      const bySignature = new Map();
+      for (const row of rows) bySignature.set(row.signature, [...(bySignature.get(row.signature) ?? []), row.id]);
+      expect([...bySignature.values()].filter(ids => ids.length > 1).map(ids => ids.sort()), '카드 서명이 같은 시스템 쌍').toEqual([['doc-essay', 'doc-myeongjo-essay']]);
+      expect(bySignature.size, '45종 중 위 한 쌍을 뺀 44종의 계산된 서체·크기·굵기·행간·자간 조합이 모두 다르다').toBe(44);
       expect(new Set(rows.map(row => row.titleFamily)).size, '제목 서체 스택이 여러 종류다').toBeGreaterThanOrEqual(10);
       for (const row of rows) {
         for (const key of ['서체 조합', '사용 맥락', '숫자', '라벨']) expect(row.facts[key], `${row.id} ${key}`).toBeTruthy();
