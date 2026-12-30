@@ -15,7 +15,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test:e2e": "playwright test",
-    "test:unit": "node --test lib/app-route.test.mjs lib/owner-url.test.mjs lib/core-owned.unit.mjs lib/type-export.unit.mjs lib/type-directions.unit.mjs"
+    "test:unit": "node --test lib/app-route.test.mjs lib/owner-url.test.mjs lib/core-owned.unit.mjs lib/type-export.unit.mjs lib/type-directions.unit.mjs lib/font-allowlist.unit.mjs"
   },
   "dependencies": {
     "@winterholic/design-system-static-kit": "file:../../vendor/core.tgz",

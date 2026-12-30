@@ -19,7 +19,7 @@ import {legacyTypeCatalogHref, normalizeTypeSelection, typeCatalogFamily, typeCa
 import {TypeDirections} from '@/features/typography/TypeDirections';
 import styles from '@/features/platform/platform.module.css';
 
-export const metadata = {title: '타이포그래피 · Materials', description: '41개 타이포 시스템을 같은 문장으로 찾고, Core Specimen과 네 시스템 비교로 확인합니다.'};
+export const metadata = {title: '타이포그래피 · Materials', description: '45개 타이포 시스템을 같은 문장으로 찾고, Core Specimen과 네 시스템 비교로 확인합니다.'};
 type Search = Record<string, string | string[] | undefined>;
 const FAMILIES = [
   ['general-product', '일반 프로덕트'], ['enterprise', '엔터프라이즈'], ['finance', '금융'], ['developer', '개발자'], ['marketing', '마케팅'],
@@ -109,7 +109,7 @@ export default async function TypographyPage({searchParams}: {searchParams: Prom
   const controls = selectedId ? typographyControls(selectedId, selectedContexts) : [];
   const numeralsFeature = NUMS_FEATURE[selected?.numerals as keyof typeof NUMS_FEATURE] ?? NUMS_FEATURE.proportional;
 
-  return <PageShell eyebrow="Library · Typography" title="타이포그래피 카탈로그" lead="같은 제목과 본문으로 41개 시스템을 훑고, 한 시스템의 27개 역할과 실제 Core 컴파일 결과를 확인합니다.">
+  return <PageShell eyebrow="Library · Typography" title="타이포그래피 카탈로그" lead={`같은 제목과 본문으로 ${all.length}개 시스템을 훑고, 한 시스템의 27개 역할과 실제 Core 컴파일 결과를 확인합니다.`}>
     <MaterialsNav current="typography" />
     <nav className={styles.typeWorkspaceNav} aria-label="타이포그래피 작업대">
       <Link href={typeCatalogHref(rawQuery, {view: 'catalog'})} prefetch={false} aria-current={workspace === 'catalog' ? 'page' : undefined}>카탈로그</Link>

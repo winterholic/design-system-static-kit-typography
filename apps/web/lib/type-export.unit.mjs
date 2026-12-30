@@ -14,7 +14,7 @@ function readVars(css) {
 }
 
 test('CSS variables for every registered type system equal the Core Specimen role values, with and without webfonts', () => {
-  assert.equal(systemIds.length, 41);
+  assert.equal(systemIds.length, 45);
   for (const id of systemIds) for (const webfonts of [false, true]) {
     const specimen = getTypographySpecimen({id, ...(webfonts ? {webfonts: true} : {})}).value;
     const vars = readVars(toCss(specimenSource(specimen)));
