@@ -30,3 +30,9 @@ TY2-00 audit actual faces, previews, versions; TY2-01 reference/corpus/rights in
 
 ## 7. Gold fixture and contract link
 [Gold Quality Casebook](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/material-v2/GOLD-QUALITY-CASEBOOK.md) G08–09 defines same-corpus comparisons and effective-font evidence. Freeze actual font files/rights, text and viewport. If fallback makes distinct systems visually identical, flag actual scope, do not count names as diversity. [Implementation Contract](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/material-v2/IMPLEMENTATION-CONTRACT.md) governs exact font/material selection, affected region and evidence invalidation. Pending verification.
+
+## Material-first Presentation 연계 (2027-01-01)
+
+[Material-first Presentation 공통 실행 규약](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md)의 해당 owner 실행 범위 및 MPP-00~06을 적용한다. 타입 시스템 자체의 조형·굵기·크기·행간·자간·한글/영문/숫자와 실제 위계가 읽히는 제목과 문단을 대표 견본으로 제공한다. 전체 웹페이지 축소를 서체 견본으로 대체하지 않는다. 동일 문장과 너비의 비교 및 실제 loaded font/fallback 표시, 확대·반응형·다국어와 export 일치를 검증한다. 목록에 모든 폰트 런타임을 올리지 않고 승인된 실제 렌더 artifact를 우선, 상세에서 필요한 폰트만 로드한다.
+
+사용자 승인 방향에 따른 P0 공개 게이트이며, 구현·실측·시각 승인·배포 완료를 의미하지 않는다.
