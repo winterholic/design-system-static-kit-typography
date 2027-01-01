@@ -24,6 +24,19 @@ for (const viewport of [{name: '1440px', width: 1440, height: 900}, {name: '390p
       expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
     });
 
+    test('Core 조립 표는 펼칠 때만 실제 크기로 보이고, 표 대신 전체 페이지를 넣지 않는다 (MPP P1/P3)', async ({page}) => {
+      await page.goto('/materials/typography?view=directions', {waitUntil: 'networkidle'});
+      await expect(page.locator('[data-testid="direction-page-fallback"]')).toHaveCount(0);
+      const first = page.locator('[data-direction] [data-testid="direction-core"]').filter({has: page.locator('[data-preview]')}).first();
+      await first.locator('summary').click();
+      const img = first.locator('img');
+      await expect(img).toBeVisible();
+      const box = await img.boundingBox();
+      // 축소하지 않는다: 그려진 폭이 컴파일 폭(720)과 같다.
+      expect(Math.round(box.width)).toBe(720);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+    });
+
     test('웹폰트 방향은 켤 때만 파일을 받고, 켜면 Pretendard 가 실제로 로드된다', async ({page}) => {
       await page.goto('/materials/typography?view=directions&webfonts=1', {waitUntil: 'networkidle'});
       await page.evaluate(() => document.fonts.ready);

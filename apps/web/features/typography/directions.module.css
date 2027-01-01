@@ -14,6 +14,8 @@
 .facts div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: var(--space-2); }
 .facts dt { color: var(--color-muted); }
 .facts dd { margin: 0; overflow-wrap: anywhere; }
-.core { margin-top: auto; min-width: 0; }
+.core { margin-top: auto; min-width: 0; border-top: 1px solid var(--color-line); padding-top: var(--space-2); }
 .tableWrap { overflow-x: auto; min-width: 0; }
 .link { text-decoration: underline; }
+.core summary { cursor: pointer; font-size: var(--text-sm); font-weight: 600; padding-block: var(--space-2); }
+.coreStage { overflow-x: auto; margin-top: var(--space-2); }

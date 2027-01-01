@@ -1,8 +1,7 @@
 import type {CSSProperties} from 'react';
 import {Thumb} from '@/features/explore/Thumb';
 import {renderSrc} from '@/features/platform/render-url';
-import {probeDesign, typographyControls, typographySpecimen} from '@/features/platform/platform.server';
-import {SCENARIOS, typeDomainContext} from '@/features/platform/type-scenarios.mjs';
+import {typographyControls, typographySpecimen} from '@/features/platform/platform.server';
 import {OwnerLink as Link} from '@/lib/OwnerLinks';
 import {typeCatalogHref} from '@/features/platform/type-catalog-state.mjs';
 import {DIRECTIONS, KOREAN_WEBFONT_SYSTEMS} from './directions.mjs';
@@ -16,17 +15,10 @@ const CORPUS = {
   numeric: '₩1,234,567 / −12.50% / 2026-12-29 09:30',
   rows: [['매출 Revenue', '1,111,111.00', '+4.6%'], ['비용 Cost', '8,888,888.50', '−12.3%'], ['순이익 Net', '10,000,000.00', '+0.8%'], ['미수금 AR', '1,000.00', '0.0%']],
 };
+// Core 표는 max-width:640px 에서 모바일 배치로 바뀐다. 데스크톱 표를 보여 주려면 그보다 넓어야 한다.
+const CORE_W = 720, CORE_H = 360;
 const NUMS = {tabular: 'tabular-nums lining-nums', proportional: 'proportional-nums lining-nums'} as const;
 const roleStyle = (role: any): CSSProperties => ({fontFamily: role?.fontFamily, fontSize: role?.size, fontWeight: role?.weight, lineHeight: role?.lineHeight, letterSpacing: `${role?.trackingEm ?? 0}em`});
-// 표를 못 받는 시스템은 Core 가 받는 첫 페이지 시나리오로 대신 컴파일한다. 이때 콘텐츠는 시나리오 것이라 위 말뭉치와 같지 않다(화면에 밝힌다).
-function pageFallback(systemId: string) {
-  const domainContext = typeDomainContext(systemId);
-  for (const scenario of [SCENARIOS.saas, SCENARIOS.editorial, SCENARIOS.commerce, SCENARIOS.erp]) {
-    const request = {purpose: scenario.purpose, ...(domainContext ? {domainContext} : {}), content: scenario.content, typeSystem: systemId, mode: 'light', candidates: 1};
-    if (probeDesign(request as any).ok) return {scenario, request};
-  }
-  return null;
-}
 const repOf = (id: string) => (evidence.reps as any[]).find(rep => rep.id === id);
 
 const fmtMb = (bytes: number) => `${(bytes / 1048576).toFixed(2)}MB`;
@@ -42,7 +34,6 @@ function DirectionCard({direction, webfonts, rawQuery, optIn = false}: {directio
   const rep = repOf(direction.id);
   const numerals = NUMS[spec.numerals as keyof typeof NUMS] ?? NUMS.proportional;
   const table = typographyControls(`type-system:${direction.system}`, spec.contexts).find(control => control.key === 'table');
-  const fallback = table?.request ? null : pageFallback(`type-system:${direction.system}`);
   return <li key={direction.id} className={styles.card} {...(optIn ? {'data-korean-webfont': direction.id} : {'data-direction': direction.id})} data-system={direction.system}>
     {spec.webfont.css ? <style>{spec.webfont.css}</style> : null}
     <header>
@@ -72,18 +63,19 @@ function DirectionCard({direction, webfonts, rawQuery, optIn = false}: {directio
       <div><dt>숫자</dt><dd>{rep.numerals === 'tabular' ? '고정폭' : '비례폭'} (자릿수 폭 편차 {rep.digitSpread})</dd></div>
       <div><dt>한글 목소리</dt><dd>제목 {rep.hangulHead} · 본문 {rep.hangulBody}{rep.scriptSplit ? ' · 글꼴 경계 있음' : ' · 글꼴 경계 없음'}</dd></div>
     </dl> : null}
-    <div className={styles.core}>
-      <h4>Core 컴파일: 표 ({table?.context ? `${table.context} 맥락` : '맥락 없음'})</h4>
+    {/* Core 조립 표는 사용 맥락(P3)이다. 목록 카드에 1280px 결과를 줄여 넣으면 글자가 읽히지 않으므로, 펼쳤을 때 720px 실제 크기로 컴파일한다.
+        표를 못 받는 시스템에 페이지 시나리오를 대신 넣던 것은 P4 대체라서 없앴다. 페이지 맥락은 시스템 Specimen 화면이 맡는다. */}
+    <details className={styles.core} data-testid="direction-core">
+      <summary>Core 조립 표 보기 <span className={styles.meta}>({table?.context ? `${table.context} 맥락` : '맥락 없음'}, 실제 크기)</span></summary>
       {table?.request
-        ? <Thumb src={renderSrc(table.request, {kind: 'components'})} preview={{kind: 'components', request: table.request}} title={`${direction.label} Core 표 컴파일 결과`} width={1280} height={360} />
+        ? <div className={styles.coreStage} tabIndex={0} role="region" aria-label={`${direction.label} Core 표 조립 결과`}>
+          <div style={{width: CORE_W + 2 /* Thumb 테두리 1px×2: 없으면 0.997배로 줄어든다 */}}><Thumb src={renderSrc(table.request, {kind: 'components'})} preview={{kind: 'components', request: table.request}} title={`${direction.label} Core 표 컴파일 결과`} width={CORE_W} height={CORE_H} /></div>
+        </div>
         : <>
           <p role="status" className="note" data-testid="direction-core-unavailable">Core가 이 시스템으로 표를 조립하지 않습니다. {table?.reason}</p>
-          {fallback ? <>
-            <p className={styles.meta} data-testid="direction-page-fallback">대신 Core가 받는 페이지 시나리오 ({fallback.scenario.label})의 컴파일 결과입니다. 콘텐츠가 위 말뭉치와 다릅니다.</p>
-            <Thumb src={renderSrc(fallback.request as any)} preview={{kind: 'assemble', request: fallback.request}} title={`${direction.label} Core 페이지 컴파일 결과`} width={1280} height={800} />
-          </> : null}
+          <p className={styles.meta}><Link className={styles.link} href={typeCatalogHref(rawQuery, {system: direction.system, view: 'specimen'})}>이 시스템의 Specimen에서 실제 페이지 맥락 보기</Link></p>
         </>}
-    </div>
+    </details>
   </li>;
 }
 
