@@ -13,7 +13,7 @@
       51607471930
     ]
   },
-  "coreSha256": "4c083906f344ed3d22dcb934633078aab1e1a46bc5a0c57fc02566dd3d287a3c",
+  "coreSha256": "01b155318b4a047a655478efe32f5f75b678216eb5bc077afa4830aa425df764",
   "acceptance": [
     "Type registry and scenario/context controls; real loaded fonts, fallback via ?fail=1, digest/license contract; preview and compare; Studio type+domain+device handoff survives host transition"
   ],
@@ -86,11 +86,11 @@
     "remaining": "Real configured sibling hosts, physical hardware, remote Git and hosting NOT_RUN/NOT_CREATED."
   },
   "coreRelease": {
-    "version": "2.2.4",
-    "commit": "3729c9169e2b627f2a612b7aac4cd219b1214473",
-    "sha256": "4c083906f344ed3d22dcb934633078aab1e1a46bc5a0c57fc02566dd3d287a3c",
-    "previousCoreSha256": "96c6fa2356be9f3913e3e793024a19eb23a68bb7bb76ce45345d572c3b35f886",
+    "version": "2.2.6",
+    "commit": "4e7cd4c060c1a0a6c9833bd1c823259af12c502e",
+    "sha256": "01b155318b4a047a655478efe32f5f75b678216eb5bc077afa4830aa425df764",
+    "previousCoreSha256": "4c083906f344ed3d22dcb934633078aab1e1a46bc5a0c57fc02566dd3d287a3c",
     "appliedBy": "core/tools/pin-core.mjs",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   }
 }
